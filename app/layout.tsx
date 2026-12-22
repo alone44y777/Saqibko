@@ -2,7 +2,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
-const siteUrl = "https://YOUR-VERCEL-DOMAIN.vercel.app";
+const siteUrl = "https://saqib-by-empire.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
